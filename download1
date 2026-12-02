@@ -139,7 +139,7 @@
     environment: 'prod',
     headline: 'Domestic Desktop Homepage',
     isSponsorship: false,
-    last_updated_date: '2026-12-02T04:29:05.366Z',
+    last_updated_date: '2026-12-02T04:42:06.673Z',
     pageType: 'section',
     pageLayout: 'layout-homepage',
     pageTags: 'cnn news,daily news,breaking news,news today,current events',
@@ -181,7 +181,7 @@
     screen_state: 'default'
   };
 
-  window.CNN.metadata = {"content":{"author":[],"branding":[],"byline":"","canonicalUrl":"https://www.cnn.com","disablePaywall":false,"disableRegwall":false,"enablePaywall":true,"enableRegwall":true,"enableSubscriptionContent":false,"firstCanonicalUrl":"https://www.cnn.com","googleEAfSEligible":false,"googleEAfSReason":"flag_off","headline":"Domestic Desktop Homepage","identifiers":{"pageStellarId":"L19wYWdlcy9jbGczNG9sOXUwMDAwNDdub2RhYnVkMW8y"},"pageType":"section","pageVariant":"landing_homepage","publishDateCreated":"2023-04-05T14:57:15.927Z","publishDatePublished":"2023-04-05T14:57:15.927Z","publishDateModified":"2026-12-02T04:29:05.366Z","section":["homepage"],"topics":{"cepBrsf":[],"cepIabt":[],"cepOther":[],"cepSent":[],"cnnSections":["homepage"],"tags":["cnn news","daily news","breaking news","news today","current events"]},"vertical":"cnn","creationSource":"","createdFromPage":"","createdFromPageStellarId":"","contentDescriptors":{}}}
+  window.CNN.metadata = {"content":{"author":[],"branding":[],"byline":"","canonicalUrl":"https://www.cnn.com","disablePaywall":false,"disableRegwall":false,"enablePaywall":true,"enableRegwall":true,"enableSubscriptionContent":false,"firstCanonicalUrl":"https://www.cnn.com","googleEAfSEligible":false,"googleEAfSReason":"flag_off","headline":"Domestic Desktop Homepage","identifiers":{"pageStellarId":"L19wYWdlcy9jbGczNG9sOXUwMDAwNDdub2RhYnVkMW8y"},"pageType":"section","pageVariant":"landing_homepage","publishDateCreated":"2023-04-05T14:57:15.927Z","publishDatePublished":"2023-04-05T14:57:15.927Z","publishDateModified":"2026-12-02T04:42:06.673Z","section":["homepage"],"topics":{"cepBrsf":[],"cepIabt":[],"cepOther":[],"cepSent":[],"cnnSections":["homepage"],"tags":["cnn news","daily news","breaking news","news today","current events"]},"vertical":"cnn","creationSource":"","createdFromPage":"","createdFromPageStellarId":"","contentDescriptors":{}}}
 
     window.ntvConfig = window.ntvConfig || {};
     window.ntvConfig.keyValues = {
@@ -5890,7 +5890,7 @@ data-component-name="container">
   data-editable=&quot;settings&quot;
 >
     Updated
-          11:29 PM EST, Tue December 1, 2026
+          11:42 PM EST, Tue December 1, 2026
       </div>"
   data-check-event-based-preview=""
   data-is-vertical-video-embed="false"
@@ -6567,17 +6567,29 @@ data-component-name="container">
     <div class="live-story-updates__field-wrapper">
         <div class="js-live-story-updates__field-links live-story-updates__field-links scrolling-enabled"
         data-editable="items" >
-                    <div data-last-updated="Wed, 02 Dec 2026 04:09:15 GMT"
-            data-fist-updated="Wed, 02 Dec 2026 04:09:15 GMT"
-            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5kuegi00003b6ucc6grln2@published"
+                    <div data-last-updated="Wed, 02 Dec 2026 05:02:22 GMT"
+            data-fist-updated="Wed, 02 Dec 2026 05:02:22 GMT"
+            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5n1ypw000o3b6ud8ir3gvq@published"
             class="live-story-updates-item liveStoryUpdatesItem">
             <hr class="live-story-updates-item__timeline-line"></hr>
             <svg width="10" height="10" xmlns="http://www.w3.org/2000/svg" class="live-story-updates-item__svg timeline-dot">
                 <circle class="circle" cx="4" cy="5" r="4" />
             </svg>
-            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 04:09:15 GMT">
+            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 05:02:22 GMT">
             </time>
-            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5kuegi00003b6ucc6grln2" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">Orange County Fire Authority rescues man trapped in Santa Ana River</span></a>
+            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5n1ypw000o3b6ud8ir3gvq" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">More than 17,000 customers without power across California</span></a>
+        </div>
+        <div data-last-updated="Wed, 02 Dec 2026 04:51:06 GMT"
+            data-fist-updated="Wed, 02 Dec 2026 04:51:06 GMT"
+            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5m5zyy00073b759k52dq8m@published"
+            class="live-story-updates-item liveStoryUpdatesItem">
+            <hr class="live-story-updates-item__timeline-line"></hr>
+            <svg width="10" height="10" xmlns="http://www.w3.org/2000/svg" class="live-story-updates-item__svg timeline-dot">
+                <circle class="circle" cx="4" cy="5" r="4" />
+            </svg>
+            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 04:51:06 GMT">
+            </time>
+            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5m5zyy00073b759k52dq8m" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">Relief in sight for SoCal as storm pushes east</span></a>
         </div>
         <div data-last-updated="Wed, 02 Dec 2026 04:12:14 GMT"
             data-fist-updated="Wed, 02 Dec 2026 04:12:14 GMT"
@@ -6603,29 +6615,17 @@ data-component-name="container">
             </time>
             <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5ld14j000b3b6uvaxadzjf" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">Pedestrian bridge over the Arroyo Simi remains closed as flood assessment underway</span></a>
         </div>
-        <div data-last-updated="Wed, 02 Dec 2026 03:47:52 GMT"
-            data-fist-updated="Wed, 02 Dec 2026 03:47:52 GMT"
-            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5gtxez00013b6t8se5qq32@published"
+        <div data-last-updated="Wed, 02 Dec 2026 04:09:15 GMT"
+            data-fist-updated="Wed, 02 Dec 2026 04:09:15 GMT"
+            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5kuegi00003b6ucc6grln2@published"
             class="live-story-updates-item liveStoryUpdatesItem">
             <hr class="live-story-updates-item__timeline-line"></hr>
             <svg width="10" height="10" xmlns="http://www.w3.org/2000/svg" class="live-story-updates-item__svg timeline-dot">
                 <circle class="circle" cx="4" cy="5" r="4" />
             </svg>
-            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 03:47:52 GMT">
+            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 04:09:15 GMT">
             </time>
-            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5gtxez00013b6t8se5qq32" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">LA mayor urges residents to "stay vigilant and prepared." The latest SoCal storm updates</span></a>
-        </div>
-        <div data-last-updated="Wed, 02 Dec 2026 03:17:45 GMT"
-            data-fist-updated="Wed, 02 Dec 2026 03:17:45 GMT"
-            data-uri="cms.cnn.com/_components/live-story-updates-item/instances/cmx5ipg1o0000356tlc0zzlss@published"
-            class="live-story-updates-item liveStoryUpdatesItem">
-            <hr class="live-story-updates-item__timeline-line"></hr>
-            <svg width="10" height="10" xmlns="http://www.w3.org/2000/svg" class="live-story-updates-item__svg timeline-dot">
-                <circle class="circle" cx="4" cy="5" r="4" />
-            </svg>
-            <time class="live-story-updates-item__timestamp active loading" datetime="Wed, 02 Dec 2026 03:17:45 GMT">
-            </time>
-            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5ipg1o0000356tlc0zzlss" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">"We're not out of the woods," LA fire chief says</span></a>
+            <a href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest#cmx5kuegi00003b6ucc6grln2" class="live-story-updates-item__a"><span class="live-story-updates-item__headline" data-editable="headline">Orange County Fire Authority rescues man trapped in Santa Ana River</span></a>
         </div>
         </div>
         <div class="live-story-updates__left-shade left-shade hide"></div>
@@ -6667,7 +6667,7 @@ data-component-name="container">
   </div>
   <div class="live-story-updates__footer liveStoryUpdates__footer">
     <a class="live-story-updates__a liveStoryUpdates__a" href="https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest">
-      <span class="live-story-updates__footer-text live-story-updates__footer-text--default liveStoryUpdates__footer-text--default">See all updates (<span class="live-story-updates__count">94</span>+)</span>
+      <span class="live-story-updates__footer-text live-story-updates__footer-text--default liveStoryUpdates__footer-text--default">See all updates (<span class="live-story-updates__count">96</span>+)</span>
       <span class="live-story-updates__footer-text live-story-updates__footer-text--package liveStoryUpdates__footer-text--package">View all updates</span>
       <span class="live-story-updates__arrow-icon liveStoryUpdates__arrow-icon"></span>
     </a>
@@ -7533,7 +7533,7 @@ data-component-name="container">
   data-editable=&quot;settings&quot;
 >
     Updated
-          11:29 PM EST, Tue December 1, 2026
+          11:42 PM EST, Tue December 1, 2026
       </div>"
   data-check-event-based-preview=""
   data-is-vertical-video-embed="false"
@@ -9128,8 +9128,8 @@ data-component-name="container">
     class='weather-forecast-widget page-top-full--alert-margin'
     data-editable='settings'
     data-card-type='none'
-    data-weather-api-init-vector='83f52bc432e7ad0524f58cb6f9a2bcfb'
-    data-weather-api-token='311c324a2231f45d33198e0786769e3c'
+    data-weather-api-init-vector='de6f574bf690f5110831288d84a8d40c'
+    data-weather-api-token='283a72430265e70580a63bbf862c1074'
     data-prompt-text='Live radar in your pocket'
 >
         <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
@@ -13094,6 +13094,113 @@ data-component-name="container">
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
+     data-open-link="/2026/12/01/politics/video/rep-ro-khanna-says-vance-called-nvidias-board-to-push-for-huangs-reinstatement-digvid-vrtc"
+     
+     data-page="cms.cnn.com/_pages/cmx5n189c001029qi9fkod1x7@published"
+     data-unselectable="true"
+     data-video-resource-parent-uri="cms.cnn.com/_components/video-resource/instances/cmx5mms2m0000356rx6310r5o@published"
+     
+     
+     
+     
+>
+    
+        
+        
+        
+    <a href="/2026/12/01/politics/video/rep-ro-khanna-says-vance-called-nvidias-board-to-push-for-huangs-reinstatement-digvid-vrtc" class="container__link container__link--type-vertical-video container_vertical-shelf-carousel__link"
+        data-link-type="vertical-video"
+    >
+                                    <div class="container__item-media-wrapper container_vertical-shelf-carousel__item-media-wrapper"
+         data-breakpoints='{"card--media-large": 525, "card--media-extra-large": 660, "card--media-card-label-show": 200}'
+    >
+        <div class="container__item-media  container_vertical-shelf-carousel__item-media">
+                        <div
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_1@published"
+  class="image vossi-image  portrait image__hide-placeholder"
+  data-image-variation="image"
+  data-name="23208697 - VanceCalledNvidia.00_00_00_00.Still002.jpg"
+  data-component-name="image"
+  data-observe-resizes
+  data-breakpoints='{"image--eq-extra-small": 115, "image--eq-small": 300, "image--eq-large": 660}'
+  data-original-ratio="1.7777777777777777"
+  data-original-height="1920"
+  data-original-width="1080"
+  data-url="https://media.cnn.com/api/v1/images/stellar/prod/23208697-vancecallednvidia-00-00-00-00-still002.jpg?c&#x3D;original"
+  data-unselectable="true"
+    >
+      
+    <div class="image__container " data-image-variation="image"
+    data-breakpoints='{"image--eq-extra-small": 115, "image--eq-small": 300, "image--show-credits": 525}'>
+       <picture class="image__picture"><source height='480' width='270' media='(min-width: 1280px)' srcset='https://media.cnn.com/api/v1/images/stellar/prod/23208697-vancecallednvidia-00-00-00-00-still002.jpg?c=9x16&q=h_480,w_270,c_fill/f_webp' type='image/webp'><img src='https://media.cnn.com/api/v1/images/stellar/prod/23208697-vancecallednvidia-00-00-00-00-still002.jpg?c=9x16&q=h_480,w_270,c_fill' alt='23208697 - VanceCalledNvidia.00_00_00_00.Still002.jpg' class='image__dam-img image__dam-img--loading' onload='this.classList.remove(&apos;image__dam-img--loading&apos;)' onerror='imageLoadError(this)' height='1920' width='1080' loading='lazy' style='--image-desktop-url:url("https://media.cnn.com/api/v1/images/stellar/prod/23208697-vancecallednvidia-00-00-00-00-still002.jpg?c=9x16&q=h_480,w_270,c_fill/f_webp");' data-img-css-vars='--image-desktop-url'/></picture>
+    </div>
+    
+    <div class="card__label-container">
+      <div class="card__label card__label--type-video">
+        <span class="card__label-icon"></span>
+        <span class="card__label-bull-span">
+          <span class="card__label-indicator">&bull;</span>
+          Video
+        </span>
+        <span class="card__label--duration">1:22</span>
+      </div>
+    </div>
+    
+      <div class="image__metadata">
+        
+        
+        <figcaption class="image__credit vossi-image__credit">CNN</figcaption>
+      </div>
+    
+</div>
+
+        </div>
+    </div>
+    </a>
+                    <a href="/2026/12/01/politics/video/rep-ro-khanna-says-vance-called-nvidias-board-to-push-for-huangs-reinstatement-digvid-vrtc" class="container__link container__link--type-vertical-video container_vertical-shelf-carousel__link"
+        data-link-type="vertical-video"
+    >
+                                <div class="container__text container_vertical-shelf-carousel__text">
+            <div class="container__headline container_vertical-shelf-carousel__headline">
+                            <!-- This needs to be all one one line or it will cause unwanted spacing due to handlebar output -->
+    <span class="container__text-label container__text-label--type-video container_vertical-shelf-carousel__text-label container_vertical-shelf-carousel__text-label--type-video container__text-label--has-duration"><span class="container__text-label--icon"></span><span class="container__text-label--text-content">Video</span></span>
+                    <span class="container__headline-text" data-editable="headline">Rep. Ro Khanna says Vance called Nvidia’s board to push for Huang’s reinstatement</span>
+                        <span class="container__video-duration container__video-duration--type-video"><span class="container__video-duration-icon container__video-duration-icon--type-video"></span>1:22</span>
+            </div>
+        </div>
+    </a>
+</li>
+
+                      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_2@published"
+     data-created-updated-by="true"
+     class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
+     data-component-name="card"
      data-open-link="/2026/12/01/business/video/nvidia-jensen-huang-china-smuggle-ebof-vrtc"
      
      data-page="cms.cnn.com/_pages/cmx5lz305001127p75hir8e7z@published"
@@ -13116,7 +13223,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_1@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_2@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="ebof vert.png"
@@ -13197,7 +13304,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_2@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_3@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13223,7 +13330,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_2@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_3@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="120740_VanHollenLeader_Vertical_Clean_Thumb.jpg"
@@ -13304,7 +13411,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_3@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_4@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13330,7 +13437,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_3@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_4@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23208858 - bass flood done.00_00_30_25.Still001.jpg"
@@ -13411,7 +13518,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_4@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_5@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13437,7 +13544,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_4@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_5@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23208808 - nvidia conference CLN.00_01_03_28.Still001.jpg"
@@ -13518,7 +13625,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_5@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_6@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13544,7 +13651,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_5@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_6@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23207737 - PriscillaExclusiveIntv.00_00_08_25.Still001.jpg"
@@ -13625,7 +13732,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_6@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_7@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13651,7 +13758,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_6@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_7@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23208117 - scotus ar-15 vrtc.00_00_01_12.Still002.png"
@@ -13732,7 +13839,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_7@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_8@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13758,7 +13865,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_7@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_8@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="buffett.jpg"
@@ -13839,7 +13946,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_8@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_9@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13865,7 +13972,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_8@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_9@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="TL Jeffries vert-Clean-digvid-vrtc.jpg"
@@ -13946,7 +14053,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_9@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_10@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -13972,7 +14079,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_9@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_10@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="120738_WXAPP SoCalFloodCondo.00_00_29_26.Still003.jpg"
@@ -14053,7 +14160,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_10@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_11@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14079,7 +14186,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_10@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_11@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23206475 - Ice director.00_00_00_00.Still002.jpg"
@@ -14160,7 +14267,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_11@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_12@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14186,7 +14293,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_11@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_12@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="PresidentHotMic_v2.00_00_45_21.Still001.jpg"
@@ -14267,7 +14374,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_12@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_13@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14293,7 +14400,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_12@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_13@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23207909 - palisades rain CLN.00_00_36_14.Still001.jpg"
@@ -14374,7 +14481,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_13@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_14@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14400,7 +14507,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_13@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_14@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23208079 - CLN Jouppi v. Alaska VV.00_00_16_12.Still001.jpg"
@@ -14481,7 +14588,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_14@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_15@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14507,7 +14614,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_14@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_15@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="stillvideo.jpg"
@@ -14588,7 +14695,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_15@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_16@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14614,7 +14721,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_15@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_16@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="VanceSpeechVVTHUMMB.jpg"
@@ -14695,7 +14802,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_16@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_17@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14721,7 +14828,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_16@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_17@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23207609 - House transpo hrg vrtc THUMB CLEAN.jpg"
@@ -14802,7 +14909,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_17@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_18@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14828,7 +14935,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_17@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_18@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="THUMBNAIL.00_00_07_28.Still001.jpg"
@@ -14909,7 +15016,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_18@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_19@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -14935,7 +15042,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_18@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_19@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="23206792 - Bon Jovi Bridge thumbnail.jpg"
@@ -15016,7 +15123,7 @@ data-component-name="container">
 
 
 
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_19@published"
+<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_20@published"
      data-created-updated-by="true"
      class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
      data-component-name="card"
@@ -15042,7 +15149,7 @@ data-component-name="container">
     >
         <div class="container__item-media  container_vertical-shelf-carousel__item-media">
                         <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_19@published"
+  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_20@published"
   class="image vossi-image  portrait image__hide-placeholder"
   data-image-variation="image"
   data-name="Screenshot 2026-12-01 at 3.21.32 PM.png"
@@ -15091,113 +15198,6 @@ data-component-name="container">
                             <!-- This needs to be all one one line or it will cause unwanted spacing due to handlebar output -->
     <span class="container__text-label container__text-label--type-video container_vertical-shelf-carousel__text-label container_vertical-shelf-carousel__text-label--type-video container__text-label--has-duration"><span class="container__text-label--icon"></span><span class="container__text-label--text-content">Video</span></span>
                     <span class="container__headline-text" data-editable="headline">What Michael Caine said about fame in 1987</span>
-                        <span class="container__video-duration container__video-duration--type-video"><span class="container__video-duration-icon container__video-duration-icon--type-video"></span>0:53</span>
-            </div>
-        </div>
-    </a>
-</li>
-
-                      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-
-
-<li data-uri="cms.cnn.com/_components/card/instances/cmhep62kn000s3b6n9jcflzuu_fill_20@published"
-     data-created-updated-by="true"
-     class="card container__item container__item--type-media-image container__item--type-section container_vertical-shelf-carousel__item container_vertical-shelf-carousel__item--type-section container_vertical-shelf-carousel__selected"
-     data-component-name="card"
-     data-open-link="/flooding-man-dog-california-weather-rescue-digvid-vrtc"
-     
-     data-page="cms.cnn.com/_pages/cmx53141i00112dnygcn8egpl@published"
-     data-unselectable="true"
-     data-video-resource-parent-uri="cms.cnn.com/_components/video-resource/instances/cmx53pdlz0000356r7843wxx5@published"
-     
-     
-     
-     
->
-    
-        
-        
-        
-    <a href="/flooding-man-dog-california-weather-rescue-digvid-vrtc" class="container__link container__link--type-vertical-video container_vertical-shelf-carousel__link"
-        data-link-type="vertical-video"
-    >
-                                    <div class="container__item-media-wrapper container_vertical-shelf-carousel__item-media-wrapper"
-         data-breakpoints='{"card--media-large": 525, "card--media-extra-large": 660, "card--media-card-label-show": 200}'
-    >
-        <div class="container__item-media  container_vertical-shelf-carousel__item-media">
-                        <div
-  data-uri="cms.cnn.com/_components/image/instances/card_cmhep62kn000s3b6n9jcflzuu_fill_20@published"
-  class="image vossi-image  portrait image__hide-placeholder"
-  data-image-variation="image"
-  data-name="ManDogRescueTHUMB.jpg"
-  data-component-name="image"
-  data-observe-resizes
-  data-breakpoints='{"image--eq-extra-small": 115, "image--eq-small": 300, "image--eq-large": 660}'
-  data-original-ratio="1.7777777777777777"
-  data-original-height="1920"
-  data-original-width="1080"
-  data-url="https://media.cnn.com/api/v1/images/stellar/prod/mandogrescuethumb.jpg?c&#x3D;original"
-  data-unselectable="true"
-    >
-      
-    <div class="image__container " data-image-variation="image"
-    data-breakpoints='{"image--eq-extra-small": 115, "image--eq-small": 300, "image--show-credits": 525}'>
-       <picture class="image__picture"><source height='480' width='270' media='(min-width: 1280px)' srcset='https://media.cnn.com/api/v1/images/stellar/prod/mandogrescuethumb.jpg?c=9x16&q=h_480,w_270,c_fill/f_webp' type='image/webp'><img src='https://media.cnn.com/api/v1/images/stellar/prod/mandogrescuethumb.jpg?c=9x16&q=h_480,w_270,c_fill' alt='ManDogRescueTHUMB.jpg' class='image__dam-img image__dam-img--loading' onload='this.classList.remove(&apos;image__dam-img--loading&apos;)' onerror='imageLoadError(this)' height='1920' width='1080' loading='lazy' style='--image-desktop-url:url("https://media.cnn.com/api/v1/images/stellar/prod/mandogrescuethumb.jpg?c=9x16&q=h_480,w_270,c_fill/f_webp");' data-img-css-vars='--image-desktop-url'/></picture>
-    </div>
-    
-    <div class="card__label-container">
-      <div class="card__label card__label--type-video">
-        <span class="card__label-icon"></span>
-        <span class="card__label-bull-span">
-          <span class="card__label-indicator">&bull;</span>
-          Video
-        </span>
-        <span class="card__label--duration">0:53</span>
-      </div>
-    </div>
-    
-      <div class="image__metadata">
-        
-        
-        <figcaption class="image__credit vossi-image__credit">KABC</figcaption>
-      </div>
-    
-</div>
-
-        </div>
-    </div>
-    </a>
-                    <a href="/flooding-man-dog-california-weather-rescue-digvid-vrtc" class="container__link container__link--type-vertical-video container_vertical-shelf-carousel__link"
-        data-link-type="vertical-video"
-    >
-                                <div class="container__text container_vertical-shelf-carousel__text">
-            <div class="container__headline container_vertical-shelf-carousel__headline">
-                            <!-- This needs to be all one one line or it will cause unwanted spacing due to handlebar output -->
-    <span class="container__text-label container__text-label--type-video container_vertical-shelf-carousel__text-label container_vertical-shelf-carousel__text-label--type-video container__text-label--has-duration"><span class="container__text-label--icon"></span><span class="container__text-label--text-content">Video</span></span>
-                    <span class="container__headline-text" data-editable="headline">Man and dog rescued from floodwater in California</span>
                         <span class="container__video-duration container__video-duration--type-video"><span class="container__video-duration-icon container__video-duration-icon--type-video"></span>0:53</span>
             </div>
         </div>
